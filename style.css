@@ -1,0 +1,28 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    color : white;
+}
+body{
+    background-color :grey
+}
+#outer{
+    background-color: black;
+    border : 5px solid white ;
+    width : 1500px;
+    height : 60px;
+
+}
+#logo{
+    color:orange;
+    font-size: 25px;
+}
+
+button{
+    background-color: orange;
+    color:white;
+
+}
+a{
+    margin-right: 200px;
+}
